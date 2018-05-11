@@ -1,3 +1,8 @@
+# Cql.Core.SqlReportingServices 2.1.2
+May 11, 2018
+
+Allow passing null value for report parameters.
+
 # Cql.Core.SqlReportingServices 2.1.0
 November 9, 2017
 
